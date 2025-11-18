@@ -30,5 +30,46 @@ int main(){
             cout<<"YES"<<endl;
         }
     }
+    // int cr1=n-1;
+    // vector<int>cr;
+    //  for (int i = 0; i < k; i++)
+    // {
+    //     if (obs[i][0]==r_q)
+    //     {
+    //         cr.push_back(obs[i][1]);
+    //     }
+    // }
+    // cr.push_back(c_q);
+    // sort(cr.begin(),cr.end());
+    // for (int i = 0; i < cr.size(); i++)
+    // {
+    //     if (cr.size()==1)
+    //     {
+    //         break;
+    //     }
+        
+    //     else if (cr[i]==c_q)
+    //     {
+    //         if ((i!=cr.size()-1)&&(i!=0))
+    //         {
+    //             cr1=cr1-cr[i-1];
+    //             cr1=cr1-(cr.size()-cr[i+1]-1);
+    //         }
+    //         else if (i==cr.size()-1)
+    //         {
+    //             cr1=cr1-cr[i-1];
+    //         }
+    //         else
+    //         {
+    //             cr1=cr1-(cr.size()-cr[i+1]-1);
+    //         }
+    //     }
+    //     else
+    //     {
+    //         cr1=cr1; 
+    //     }
+    // }
+    // cout<<cr1<<endl;
+
     return 0;
 }
